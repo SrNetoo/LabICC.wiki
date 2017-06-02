@@ -1,0 +1,118 @@
+aluno@DebianGrad:~$ cd Documentos/
+aluno@DebianGrad:~/Documentos$ mkdir teste
+aluno@DebianGrad:~/Documentos$ ls
+teste
+aluno@DebianGrad:~/Documentos$ cd teste
+aluno@DebianGrad:~/Documentos/teste$ touch teste1.c teste2.c
+aluno@DebianGrad:~/Documentos/teste$ ls
+teste1.c  teste2.c
+aluno@DebianGrad:~/Documentos/teste$ rm teste2.c
+aluno@DebianGrad:~/Documentos/teste$ ls
+teste1.c
+aluno@DebianGrad:~/Documentos/teste$ rm -r teste
+rm: não foi possível remover "teste": Arquivo ou diretório não encontrado
+aluno@DebianGrad:~/Documentos/teste$ ls
+teste1.c
+aluno@DebianGrad:~/Documentos/teste$ cd ..
+aluno@DebianGrad:~/Documentos$ rm -r teste
+aluno@DebianGrad:~/Documentos$ ls
+aluno@DebianGrad:~/Documentos$ mkdir teste
+aluno@DebianGrad:~/Documentos$ cd teste
+aluno@DebianGrad:~/Documentos/teste$ ls
+aluno@DebianGrad:~/Documentos/teste$ touch teste.c
+aluno@DebianGrad:~/Documentos/teste$ ls
+teste.c
+aluno@DebianGrad:~/Documentos/teste$ nano teste.c
+aluno@DebianGrad:~/Documentos/teste$ ls
+teste.c
+aluno@DebianGrad:~/Documentos/teste$ nano teste.c
+aluno@DebianGrad:~/Documentos/teste$ gcc teste.c -o teste
+aluno@DebianGrad:~/Documentos/teste$ ls
+teste  teste.c
+aluno@DebianGrad:~/Documentos/teste$ ./teste
+Hello Pururuuu!!!
+aluno@DebianGrad:~/Documentos/teste$ cp teste.c teste2.c
+aluno@DebianGrad:~/Documentos/teste$ ls
+teste  teste2.c  teste.c
+aluno@DebianGrad:~/Documentos/teste$ nano teste.c
+aluno@DebianGrad:~/Documentos/teste$ nano teste2.c
+aluno@DebianGrad:~/Documentos/teste$ rm teste2.c
+aluno@DebianGrad:~/Documentos/teste$ ls
+teste  teste.c
+aluno@DebianGrad:~/Documentos/teste$ mv teste.c teste2.c
+aluno@DebianGrad:~/Documentos/teste$ ls
+teste  teste2.c
+aluno@DebianGrad:~/Documentos/teste$ mv teste2.c..
+mv: falta o operando arquivo de destino após "teste2.c.."
+Experimente "mv --help" para mais informações.
+aluno@DebianGrad:~/Documentos/teste$ ls
+teste  teste2.c
+aluno@DebianGrad:~/Documentos/teste$ cd..
+bash: cd..: comando não encontrado
+aluno@DebianGrad:~/Documentos/teste$ ls
+teste  teste2.c
+aluno@DebianGrad:~/Documentos/teste$ mv teste2.c ..
+aluno@DebianGrad:~/Documentos/teste$ ls
+teste
+aluno@DebianGrad:~/Documentos/teste$ cd ..
+aluno@DebianGrad:~/Documentos$ ls
+teste  teste2.c
+aluno@DebianGrad:~/Documentos$ mv teste2.c teste/nome.c
+aluno@DebianGrad:~/Documentos$ cd teste
+aluno@DebianGrad:~/Documentos/teste$ ls
+nome.c  teste
+aluno@DebianGrad:~/Documentos/teste$ cd
+aluno@DebianGrad:~$ ls
+Área de trabalho  Downloads  Modelos  Público  workspace
+Documentos        Imagens    Música   Vídeos
+aluno@DebianGrad:~$ cd teste
+bash: cd: teste: Arquivo ou diretório não encontrado
+aluno@DebianGrad:~$ cd Documentos/
+aluno@DebianGrad:~/Documentos$ cd teste
+aluno@DebianGrad:~/Documentos/teste$ ls
+nome.c  teste
+aluno@DebianGrad:~/Documentos/teste$ gcc nome.c -o nome
+aluno@DebianGrad:~/Documentos/teste$ ls
+nome  nome.c  teste
+aluno@DebianGrad:~/Documentos/teste$ ./teste
+Hello Pururuuu!!!
+aluno@DebianGrad:~/Documentos/teste$ ./nome
+Hello Pururuuu!!!
+aluno@DebianGrad:~/Documentos/teste$ cd
+aluno@DebianGrad:~$ ls
+Área de trabalho  Downloads  Modelos  Público  workspace
+Documentos        Imagens    Música   Vídeos
+aluno@DebianGrad:~$ sudo apt-get install libreoffice
+[sudo] password for aluno: 
+Sorry, try again.
+[sudo] password for aluno: 
+Sorry, try again.
+[sudo] password for aluno: 
+
+[1]+  Parado                  sudo apt-get install libreoffice
+aluno@DebianGrad:~$ cd
+aluno@DebianGrad:~$ ls
+Área de trabalho  Downloads  Modelos  Público  workspace
+Documentos        Imagens    Música   Vídeos
+aluno@DebianGrad:~$ sudo apt-get install libreoffice
+[sudo] password for aluno: 
+
+[2]+  Parado                  sudo apt-get install libreoffice
+aluno@DebianGrad:~$ ls
+Área de trabalho  Downloads  Modelos  Público  workspace
+Documentos        Imagens    Música   Vídeos
+aluno@DebianGrad:~$ cd Documentos/
+aluno@DebianGrad:~/Documentos$ ls
+teste
+aluno@DebianGrad:~/Documentos$ cd teste
+aluno@DebianGrad:~/Documentos/teste$ ls
+nome  nome.c  teste
+aluno@DebianGrad:~/Documentos/teste$ cd ..
+aluno@DebianGrad:~/Documentos$ mkdir whartog_example
+aluno@DebianGrad:~/Documentos$ cd whartog_example/
+aluno@DebianGrad:~/Documentos/whartog_example$ ls
+aluno@DebianGrad:~/Documentos/whartog_example$ touch teste3.c
+aluno@DebianGrad:~/Documentos/whartog_example$ ls
+teste3.c
+aluno@DebianGrad:~/Documentos/whartog_example$ ^C
+aluno@DebianGrad:~/Documentos/whartog_example$ 
